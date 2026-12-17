@@ -134,12 +134,12 @@ export const WORK = [
 ];
 
 export const EXPERIENCE = [
-  { year: '2026', company: 'PTPN III Holding', role: 'Officer Data Support Intern (DSPS) — dasbor L&D, LM & magang grup PTPN', when: 'Sep 2026 — kini', image: '/journey/aboutptpn.png' },
+  { year: '2026', company: 'PT Perkebunan Nusantara III Holding (Persero)', role: 'Officer Data Support Intern (DSPS) — dasbor L&D, LM & magang grup PTPN', when: 'Sep 2026 — kini', image: '/journey/aboutptpn.png' },
   { year: '2025', company: 'BPJS Ketenagakerjaan', role: 'IT Team Coordinator & Admin Support', when: 'Agu — Des 2025', image: '/journey/aboutbpjs.png' },
-  { year: '2025', company: 'Bank Sumut', role: 'Divisi Operasional', when: 'Jun — Jul 2025', image: '/journey/aboutbanksumut.png' },
-  { year: '2025', company: 'Bank Syariah Indonesia', role: 'Back Office', when: 'Mar — Jun 2025', image: '/journey/aboutsbi.png' },
+  { year: '2025', company: 'PT Bank Sumut', role: 'Divisi Operasional', when: 'Jun — Jul 2025', image: '/journey/aboutbanksumut.png' },
+  { year: '2025', company: 'PT Bank Syariah Indonesia', role: 'Back Office', when: 'Mar — Jun 2025', image: '/journey/aboutsbi.png' },
   { year: '2024', company: 'HIMTI USU', role: 'Kepala Divisi Media Kreatif', when: 'Sep 2024 — Sep 2025', image: '/gallery/Pelantikan HIMTI.webp' },
-  { year: '2022', company: 'Telkom Akses', role: 'Fiber Technician — magang bersertifikat', when: 'Feb — Apr 2022', image: '/journey/abouttelom.png' },
+  { year: '2022', company: 'PT Telkom Akses', role: 'Fiber Technician — magang bersertifikat', when: 'Feb — Apr 2022', image: '/journey/abouttelom.png' },
 ];
 
 export const ARCHIVE = [
