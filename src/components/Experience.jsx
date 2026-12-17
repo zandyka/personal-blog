@@ -25,47 +25,21 @@ import { useSoundContext } from './ui/SoundProvider';
 import { Parallax, ScrollReveal } from './ui/ScrollMotion';
 import { useTilt } from '../hooks/useTilt';
 
-// 1. Work Experiences in chronological timeline order (starting from Telkom Akses)
+// 1. Work Experiences in reverse chronological order (newest to oldest)
 const WORK_EXPERIENCES = [
   {
-    id: 'telkom-akses',
-    company: 'PT. Telkom Akses Indonesia',
-    role: 'Fiber Technician Intern',
-    period: 'Februari 2022 - April 2022',
+    id: 'ptpn',
+    company: 'PT Perkebunan Nusantara III Holding (Persero)',
+    role: 'Officer Data Support Intern',
+    period: 'September 2026 - Sekarang',
     type: 'Internship',
-    logo: '/logos/trim/telkom.webp',
+    logo: '/logos/logo ptpn.png',
     logoWide: true,
-    icon: Network,
-    description:
-      'Melakukan penyambungan kabel fiber optik (fusion splicing), pengujian redaman OPM/OTDR, serta pemeliharaan infrastruktur jaringan GPON di lapangan.',
-    tags: ['Fiber Optic', 'GPON Infrastructure', 'Field Diagnostics', 'Fusion Splicing'],
-  },
-  {
-    id: 'bsi',
-    company: 'PT. Bank Syariah Indonesia (BSI)',
-    role: 'Back Office Intern',
-    period: 'Maret 2025 - Juni 2025',
-    type: 'Internship',
-    logo: '/logos/trim/bsi.webp',
-    logoWide: true,
-    icon: Landmark,
-    description:
-      'Bertanggung jawab atas verifikasi data operasional perbankan, tata kelola kearsipan dokumen nasabah, dan kepatuhan administrasi dengan standar kerahasiaan tinggi.',
-    tags: ['Banking Admin', 'Data Verification', 'Compliance', 'Archival Management'],
-  },
-  {
-    id: 'bank-sumut',
-    company: 'PT. Bank Sumut',
-    role: 'Operational Division Intern',
-    period: 'Juni 2025 - Juli 2025',
-    type: 'Internship',
-    logo: '/logos/trim/bank-sumut.webp',
-    logoWide: true,
-    logoBg: '#224192',
+    logoBg: '#ffffff',
     icon: Building2,
     description:
-      'Mendukung pemrosesan transaksi harian nasabah, penanganan pertanyaan layanan, serta penerapan standar operasional prosedur (SOP) perbankan.',
-    tags: ['Banking Operations', 'Transaction Processing', 'Customer Service'],
+      'Mengembangkan sistem dashboard Learning & Development (L&D), Portal Laporan Manajemen (LM), konsolidasi anggaran RKAP, serta platform rekap penyerapan magang (Magenta BUMN, Kemnaker, Mandiri) lintas Holding, Subholding, dan anak perusahaan PTPN Group. Mengotomasi alur pemrosesan data manual untuk meningkatkan efisiensi dan akurasi pelaporan korporat.',
+    tags: ['Officer Data Support', 'DSPS', 'L&D Dashboard', 'Management Reporting (LM)', 'RKAP Budgeting', 'Data Automation'],
   },
   {
     id: 'bpjs',
@@ -81,18 +55,44 @@ const WORK_EXPERIENCES = [
     tags: ['IT Support', 'Dashboard Analytics', 'Data Management', 'JMO Troubleshooting'],
   },
   {
-    id: 'ptpn',
-    company: 'PT Perkebunan Nusantara III Holding (Persero)',
-    role: 'Officer Data Support Intern',
-    period: 'September 2026 - Sekarang',
+    id: 'bank-sumut',
+    company: 'PT Bank Sumut',
+    role: 'Operational Division Intern',
+    period: 'Juni 2025 - Juli 2025',
     type: 'Internship',
-    logo: '/logos/logo ptpn.png',
+    logo: '/logos/trim/bank-sumut.webp',
     logoWide: true,
-    logoBg: '#ffffff',
+    logoBg: '#224192',
     icon: Building2,
     description:
-      'Mengembangkan sistem dashboard Learning & Development (L&D), Portal Laporan Manajemen (LM), konsolidasi anggaran RKAP, serta platform rekap penyerapan magang (Magenta BUMN, Kemnaker, Mandiri) lintas Holding, Subholding, dan anak perusahaan PTPN Group. Mengotomasi alur pemrosesan data manual untuk meningkatkan efisiensi dan akurasi pelaporan korporat.',
-    tags: ['Officer Data Support', 'DSPS', 'L&D Dashboard', 'Management Reporting (LM)', 'RKAP Budgeting', 'Data Automation'],
+      'Mendukung pemrosesan transaksi harian nasabah, penanganan pertanyaan layanan, serta penerapan standar operasional prosedur (SOP) perbankan.',
+    tags: ['Banking Operations', 'Transaction Processing', 'Customer Service'],
+  },
+  {
+    id: 'bsi',
+    company: 'PT Bank Syariah Indonesia (BSI)',
+    role: 'Back Office Intern',
+    period: 'Maret 2025 - Juni 2025',
+    type: 'Internship',
+    logo: '/logos/trim/bsi.webp',
+    logoWide: true,
+    icon: Landmark,
+    description:
+      'Bertanggung jawab atas verifikasi data operasional perbankan, tata kelola kearsipan dokumen nasabah, dan kepatuhan administrasi dengan standar kerahasiaan tinggi.',
+    tags: ['Banking Admin', 'Data Verification', 'Compliance', 'Archival Management'],
+  },
+  {
+    id: 'telkom-akses',
+    company: 'PT Telkom Akses Indonesia',
+    role: 'Fiber Technician Intern',
+    period: 'Februari 2022 - April 2022',
+    type: 'Internship',
+    logo: '/logos/trim/telkom.webp',
+    logoWide: true,
+    icon: Network,
+    description:
+      'Melakukan penyambungan kabel fiber optik (fusion splicing), pengujian redaman OPM/OTDR, serta pemeliharaan infrastruktur jaringan GPON di lapangan.',
+    tags: ['Fiber Optic', 'GPON Infrastructure', 'Field Diagnostics', 'Fusion Splicing'],
   },
 ];
 
@@ -169,16 +169,16 @@ const ACTIVITY_EXPERIENCES = [
   },
   {
     id: 'rindu-tenang',
-    company: 'Pagelaran Seni & Musik "Rindu Tenang"',
-    role: 'Divisi Ticketing & Logistik',
+    company: 'PT Rindu Tenang Indonesia',
+    role: 'Event Organizer Staff — Divisi Ticketing & Logistik',
     period: '2025',
     type: 'Event Organizer',
     logo: '/logos/trim/rindu-tenang.webp',
     logoWide: true,
     icon: Sparkles,
     description:
-      'Bertanggung jawab atas manajemen sistem ticketing (penjualan, pendataan, dan validasi tiket pengunjung) serta pengelolaan logistik perlengkapan acara dan operasional panggung guna menyukseskan gelaran acara seni musik Rindu Tenang.',
-    tags: ['Ticketing System', 'Logistik Acara', 'Event Organizer', 'Stage Operations'],
+      'Menangani operasional ticketing dan pengelolaan data peserta, manajemen logistik termasuk kontrol inventaris suvenir, hadiah, dan perlengkapan acara, serta koordinasi kelancaran distribusi kebutuhan event pada program kajian & spiritual healing bersama PT Rindu Tenang Indonesia.',
+    tags: ['Ticketing Operations', 'Attendee Management', 'Event Logistics', 'PT Rindu Tenang Indonesia'],
   },
 ];
 
@@ -652,7 +652,7 @@ const Experience = () => {
                 fontWeight: 300,
               }}
             >
-              Rekam jejak pengalaman magang dan kerja profesional yang diurutkan secara kronologis mulai dari telekomunikasi, perbankan, IT operasional hingga BUMN holding perkebunan.
+              Rekam jejak pengalaman magang dan kerja profesional yang diurutkan dari terbaru hingga sebelumnya — mencakup BUMN holding perkebunan, IT operasional, perbankan, hingga telekomunikasi.
             </p>
           </motion.div>
         </ScrollReveal>
