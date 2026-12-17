@@ -134,7 +134,7 @@ export const WORK = [
 ];
 
 export const EXPERIENCE = [
-  { year: '2026', company: 'PTPN III Holding', role: 'Officer Data Support Intern — dasbor L&D seluruh grup PTPN', when: 'Sep 2026 — kini', image: '/journey/aboutptpn.png' },
+  { year: '2026', company: 'PTPN III Holding', role: 'Officer Data Support Intern (DSPS) — dasbor L&D, LM & magang grup PTPN', when: 'Sep 2026 — kini', image: '/journey/aboutptpn.png' },
   { year: '2025', company: 'BPJS Ketenagakerjaan', role: 'IT Team Coordinator & Admin Support', when: 'Agu — Des 2025', image: '/journey/aboutbpjs.png' },
   { year: '2025', company: 'Bank Sumut', role: 'Divisi Operasional', when: 'Jun — Jul 2025', image: '/journey/aboutbanksumut.png' },
   { year: '2025', company: 'Bank Syariah Indonesia', role: 'Back Office', when: 'Mar — Jun 2025', image: '/journey/aboutsbi.png' },
@@ -160,7 +160,7 @@ export const ARCHIVE = [
 ];
 
 export const STATS = [
-  { value: 4, decimals: 0, suffix: '', label: 'Aplikasi dirilis', note: 'Mobile AI, web full-stack, dan dua dasbor' },
+  { value: 7, decimals: 0, suffix: '', label: 'Aplikasi dirilis', note: 'Mobile AI, web full-stack, dan lima dasbor/portal' },
   { value: 5, decimals: 0, suffix: '', label: 'Pengalaman magang', note: 'PTPN III, BPJS TK, Bank Sumut, BSI, Telkom Akses' },
   { value: 14, decimals: 0, suffix: '', label: 'Sertifikasi', note: 'Huawei, Kominfo, BNSP, Google, Dicoding' },
   { value: 14, decimals: 0, suffix: '', label: 'Karya desain', note: 'Lanyard, ID card, banner, feed Instagram' },

@@ -91,8 +91,8 @@ const WORK_EXPERIENCES = [
     logoBg: '#ffffff',
     icon: Building2,
     description:
-      'Mengembangkan sistem dashboard Learning & Development (L&D) terpusat untuk monitoring data pelatihan seluruh PTPN Group (Holding, Subholding, dan anak perusahaan), mengonsolidasikan anggaran RKAP ke dalam dashboard, serta mengotomasi alur pemrosesan data manual untuk meningkatkan efisiensi dan akurasi pelaporan.',
-    tags: ['Officer Data Support', 'L&D Dashboard', 'PTPN Holding', 'RKAP Budgeting', 'Data Automation'],
+      'Mengembangkan sistem dashboard Learning & Development (L&D), Portal Laporan Manajemen (LM), konsolidasi anggaran RKAP, serta platform rekap penyerapan magang (Magenta BUMN, Kemnaker, Mandiri) lintas Holding, Subholding, dan anak perusahaan PTPN Group. Mengotomasi alur pemrosesan data manual untuk meningkatkan efisiensi dan akurasi pelaporan korporat.',
+    tags: ['Officer Data Support', 'DSPS', 'L&D Dashboard', 'Management Reporting (LM)', 'RKAP Budgeting', 'Data Automation'],
   },
 ];
 
@@ -103,7 +103,7 @@ const TRAINING_EXPERIENCES = [
     company: 'Vocational School Graduate Academy (VSGA)',
     organizer: 'Digital Talent Scholarship (DTS) — Kominfo RI',
     role: 'Junior Mobile Programmer (JMP)',
-    period: 'April 2023 - Mei 2023',
+    period: 'Juni 2023 - Juli 2023',
     type: 'Pelatihan',
     logo: '/logos/logo kominfo.png',
     icon: Award,
@@ -171,7 +171,7 @@ const ACTIVITY_EXPERIENCES = [
     id: 'rindu-tenang',
     company: 'Pagelaran Seni & Musik "Rindu Tenang"',
     role: 'Divisi Ticketing & Logistik',
-    period: '2024',
+    period: '2025',
     type: 'Event Organizer',
     logo: '/logos/trim/rindu-tenang.webp',
     logoWide: true,

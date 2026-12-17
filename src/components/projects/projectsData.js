@@ -25,8 +25,8 @@ export const SOFTWARE_PROJECTS = [
     typeIcon: Building2,
     accent: '#15803D',
     description:
-      'Platform digital terpadu Divisi Strategi & Pengembangan SDM (DSPS) PTPN III (Persero) Holding untuk memusatkan monitoring operasional harian: dashboard eksekutif, task management dengan penanggung jawab & label prioritas, agenda dan kalender terpadu, progres proyek strategis, monitoring inisiatif HECTO terhubung API, basis data peserta magang, repositori Kebijakan & SOP dengan pratinjau dokumen Word, serta pengingat tugas otomatis via WhatsApp setiap hari kerja pukul 09.00 WIB.',
-    techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS v4', 'Supabase', 'WhatsApp API'],
+      'Platform digital terpadu Divisi Strategi & Pengembangan SDM (DSPS) PTPN III (Persero) Holding untuk memusatkan monitoring L&D dan operasional harian: dashboard eksekutif KPI, task management dengan penanggung jawab & prioritas, agenda kalender terpadu, monitoring inisiatif strategis HECTO, integrasi e-learning AgroNow, basis data peserta magang, repositori Kebijakan & SOP dengan pratinjau dokumen Word di browser, hak akses berbasis peran (RBAC), ekspor laporan Excel (.xlsx), serta pengingat tugas otomatis via WhatsApp setiap hari kerja pukul 09.00 WIB.',
+    techStack: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Supabase', 'WhatsApp API', 'RBAC'],
     image: '/projects/dashboard-dsps-ptpn3.webp',
   },
   {

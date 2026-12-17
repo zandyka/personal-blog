@@ -30,14 +30,14 @@ const FAQ_ITEMS = [
     id: 'roles',
     question: 'Posisi atau peran apa yang paling Anda kuasai?',
     answer:
-      'Fokus utama saya terbagi ke dalam tiga domain utama: (1) Software Engineer / Full-Stack Web Developer (React.js, Laravel, REST API), (2) Mobile AI Developer (Flutter, TensorFlow Lite), dan (3) Data Support & Banking Operations Specialist (L&D dashboard systems, rekonsiliasi data, audit kepatuhan, dan otomasi alur kerja korporat).',
+      'Fokus utama saya mencakup tiga domain yang saling terhubung: (1) Software & Full-Stack Web Engineering (React.js, Next.js, TypeScript, Laravel, Supabase), (2) Mobile & AI Engineering (Flutter, TensorFlow Lite, MediaPipe, LLM API Integration), serta (3) Human Capital / L&D Systems, IT Infrastructure & Data Automation (dashboard L&D, Management Reporting LM, konsolidasi RKAP, dan manajemen penyerapan magang lintas entitas).',
     tag: 'Spesialisasi Karir',
   },
   {
     id: 'tech-stack',
     question: 'Tech stack apa saja yang menjadi senjata utama Anda?',
     answer:
-      'Frontend: React.js, Tailwind CSS, Vite, JavaScript modern. Backend & Database: Laravel 11, PHP, RESTful API, MySQL. Mobile & AI: Flutter, Dart, Python, TensorFlow Lite, dan MediaPipe Computer Vision.',
+      'Software & Web: React.js, Next.js, TypeScript, Tailwind CSS, Vite, Laravel 11, PHP, Node.js, RESTful API. Mobile & AI: Flutter, Dart, Python, TensorFlow Lite, MediaPipe, LLM API (Gemini, Claude), Microsoft Fabric. Database & Automation: Supabase (RLS), PostgreSQL, MySQL, Google Sheets API, SheetJS, Recharts, Chart.js. Network & Infra: HCIA-Datacom, MikroTik, Fiber Optic/GPON, Linux.',
     tag: 'Teknologi & Tools',
   },
   {

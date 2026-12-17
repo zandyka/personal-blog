@@ -55,7 +55,7 @@ function queryLocalMemory(query) {
     (q.includes('pengalaman') && (q.includes('kerja') || q.includes('zacky')))
   ) {
     return {
-      text: 'Zacky memiliki 5 rekam jejak pengalaman magang profesional yang solid:\n\n1. **PT Perkebunan Nusantara III Holding (Persero)** *(Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta)*: Mengembangkan sistem dashboard Learning & Development (L&D) terpusat seluruh PTPN Group, konsolidasi anggaran RKAP, dan otomasi alur pemrosesan data korporat.\n2. **BPJS Ketenagakerjaan Medan Kota (IT Team Coordinator & Admin Support)**: Membangun sistem monitoring MBKM SIGMA (React.js & Laravel 11) dan troubleshooting aplikasi mobile JMO.\n3. **PT. Bank Sumut (Operational Division)**: Mengelola transaksi operasional SOP, kliring, dan membuat dashboard analitik transaksi.\n4. **PT. Bank Syariah Indonesia (BSI KCP Medan Area - Back Office)**: Verifikasi data perbankan, administrasi dokumen pembiayaan syariah, dan tata kelola kearsipan berstandar kepatuhan tinggi.\n5. **PT. Telkom Akses Indonesia (Fiber Technician)**: Fusion splicing kabel fiber optik, pengujian OPM/OTDR, dan pemeliharaan jaringan GPON.',
+      text: 'Zacky memiliki 5 rekam jejak pengalaman magang profesional yang solid:\n\n1. **PT Perkebunan Nusantara III Holding (Persero) — DSPS** *(Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta)*: Membangun Dashboard Eksekutif L&D DSPS, Portal LM Entitas (Laporan Manajemen & RKAP), serta Dashboard Rekap Penyerapan Magang (11 entitas, 27 unit — Magenta BUMN, Kemnaker, Mandiri) lintas PTPN Group.\n2. **BPJS Ketenagakerjaan Medan Kota (IT Team Coordinator)**: Membangun platform monitoring MBKM SIGMA BPJSTK (React.js, Laravel 11, MySQL) untuk 198 peserta dan troubleshooting aplikasi mobile JMO.\n3. **PT. Bank Sumut (Operational Division)**: Pemrosesan transaksi operasional sesuai SOP, layanan nasabah, dan dashboard analitik transaksi.\n4. **PT. Bank Syariah Indonesia (BSI - Back Office)**: Verifikasi data perbankan, administrasi dokumen, dan kearsipan berstandar kepatuhan tinggi.\n5. **PT. Telkom Akses Indonesia (Fiber Technician)**: Instalasi & fusion splicing fiber optik, pengujian OPM/OTDR, serta pemeliharaan jaringan GPON.',
       badge: 'Pengalaman Magang & Korporat',
       actions: [{ label: 'Buka Halaman Experience', link: '/experience' }],
     };
@@ -65,14 +65,17 @@ function queryLocalMemory(query) {
   if (
     q.includes('handspeak') ||
     q.includes('bisindo') ||
+    q.includes('dsps') ||
+    q.includes('portal lm') ||
+    q.includes('rekap magang') ||
     q.includes('proyek unggulan') ||
     q.includes('karya unggulan') ||
     (q.includes('proyek') && !q.includes('lain')) ||
     q.includes('sigma')
   ) {
     return {
-      text: 'Proyek unggulan riset Zacky adalah **Handspeak — BISINDO Sign Language Translator**:\n\n• Aplikasi mobile Android AI yang menerjemahkan bahasa isyarat Indonesia secara real-time dengan akurasi validasi **94.71% pada 26 kelas alfabet (A–Z)**.\n• Dibangun menggunakan **Flutter, Python, TensorFlow Lite, dan MediaPipe Hands** (ekstraksi 21 titik koordinat, feature vector 176 dimensi).\n\nSelain itu, Zacky juga membangun **Mahaasyik Resto** (aplikasi web restoran full-stack React.js + Laravel 11 + Midtrans Snap), **SIGMA BPJSTK** (sistem monitoring MBKM enterprise), dan **Visualisasi Rekapan Bank Sumut**.',
-      badge: 'Riset Handspeak & Proyek AI',
+      text: 'Zacky telah merilis 7 platform & proyek unggulan di bidang Enterprise, Web Full-Stack, dan Mobile AI:\n\n• **Dashboard Eksekutif L&D & Operasional DSPS (PTPN III Holding)**: React 19, TypeScript, Tailwind CSS v4, Supabase, integrasi AgroNow, HECTO, SOP Word preview, & pengingat WhatsApp API 09:00 WIB.\n• **Portal LM Entitas PTPN Group**: Pelaporan & konsolidasi Laporan Manajemen & RKAP lintas entitas dengan Supabase RLS & bulk Excel SheetJS.\n• **PTPN Group Internship Absorption Dashboard**: Next.js 16, Recharts, dan sinkronisasi dua arah Google Sheets API v4 (11 entitas, 27 unit).\n• **HandSpeak App (BISINDO AI)**: Android AI offline (Flutter, Python, TensorFlow Lite, MediaPipe) akurasi **94.71%** (26 kelas huruf A–Z).\n• **Mahaasyik Resto**, **SIGMA BPJSTK**, dan **Visualisasi Rekapan Bank Sumut**.',
+      badge: 'Proyek Enterprise, Web & AI',
       actions: [{ label: 'Lihat Semua Proyek', link: '/projects' }],
     };
   }

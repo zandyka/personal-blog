@@ -33,37 +33,47 @@ PROFIL UTAMA:
 - Kontak: Email: ${CONTACT_EMAIL}, LinkedIn: ${LINKEDIN_DISPLAY}.
 
 PENGALAMAN MAGANG & KERJA (5 Institusi):
-1. PT Perkebunan Nusantara III Holding (Persero) — Divisi Strategi dan Pengembangan SDM (Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta):
-   - Mengembangkan sistem dashboard Learning & Development (L&D) terpusat untuk monitoring data pelatihan seluruh PTPN Group (Holding, Subholding, dan anak perusahaan).
-   - Mengonsolidasikan anggaran RKAP ke dalam dashboard pelaporan korporat terpusat.
-   - Mengotomasi alur pemrosesan data manual untuk meningkatkan efisiensi dan akurasi pelaporan.
-2. BPJS Ketenagakerjaan Cabang Medan Kota (IT Team Coordinator & Admin Support - Agu 2025 – Des 2025):
-   - Mengembangkan SIGMA (Sistem Informasi & Monitoring Magang MBKM) berbasis React.js & Laravel 11.
-   - Troubleshooting kendala teknis aplikasi mobile JMO (Jamsostek Mobile) dan rekonsiliasi data kepesertaan.
+1. PT Perkebunan Nusantara III Holding (Persero) — Divisi Strategi dan Pengembangan SDM / DSPS (Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta):
+   - Mengembangkan sistem dashboard Learning & Development (L&D), Portal Laporan Manajemen (LM), konsolidasi anggaran RKAP, dan platform rekap penyerapan magang (Magenta BUMN, Kemnaker, Mandiri) lintas Holding, Subholding, dan anak perusahaan PTPN Group.
+   - Mengotomasi alur pemrosesan data manual menjadi proses otomatis untuk meningkatkan efisiensi dan akurasi pelaporan korporat.
+2. BPJS Ketenagakerjaan Cabang Medan Kota (IT Team Coordinator - Agu 2025 – Des 2025):
+   - Mengembangkan SIGMA BPJSTK (Sistem Informasi & Monitoring Magang MBKM) berbasis React.js, Laravel 11, dan MySQL untuk 198 peserta.
+   - Koordinasi sistem IT magang, dukungan teknis webinar, aktivasi/troubleshooting aplikasi mobile JMO (Jamsostek Mobile), serta data blasting & pelaporan progres JMO.
 3. PT. Bank Sumut (Operational Division - Jun 2025 – Jul 2025):
-   - Menjalankan SOP operasional perbankan harian, penanganan kliring transaksi, dan rekonsiliasi data keuangan.
-   - Mengembangkan dashboard visualisasi analitik data rekap transaksi operasional cabang.
+   - Menjalankan SOP operasional perbankan harian, layanan nasabah, kliring transaksi, serta membuat dashboard visualisasi analitik rekap transaksi operasional.
 4. PT. Bank Syariah Indonesia (BSI KCP Medan Area - Back Office - Mar 2025 – Jun 2025):
-   - Verifikasi data nasabah & dokumen pembiayaan syariah dengan standar kepatuhan (*compliance*) tinggi.
-   - Manajemen kearsipan legal perbankan dan administrasi berkas back-office.
+   - Administrasi back-office, manajemen data, verifikasi dokumen, dan kearsipan berstandar kepatuhan (*compliance*) tinggi (tersertifikasi).
 5. PT. Telkom Akses Indonesia (Fiber Technician - Feb 2022 – Apr 2022):
-   - Fusion splicing kabel fiber optik, pengujian redaman sinyal dengan OPM/OTDR, dan pemeliharaan jaringan GPON.
+   - Instalasi, pemeliharaan, dan perbaikan kabel fiber optik (fusion splicing), pengujian OPM/OTDR, serta jaringan server GPON/FTTH.
 
-PROYEK & RISET UNGGULAN:
-1. Handspeak — BISINDO Sign Language Translator:
-   - Aplikasi mobile Android penerjemah bahasa isyarat BISINDO dua tangan secara real-time dengan akurasi validasi 94.71% pada 26 kelas alfabet (A–Z).
-   - Teknologi: Flutter, Python, TensorFlow Lite, dan Computer Vision MediaPipe Hand Landmarker (ekstraksi 21 titik koordinat, feature vector 176 dimensi).
-2. Mahaasyik Resto:
-   - Platform web manajemen restoran full-stack production-ready (React.js Vite + Tailwind CSS, Laravel 11 RESTful API, MySQL) terintegrasi Midtrans Snap payment gateway dengan automated webhook callback, dideploy di Vercel & Railway.
-3. SIGMA BPJSTK:
-   - Web application enterprise monitoring mahasiswa MBKM di BPJS Ketenagakerjaan Medan Kota (React.js, Laravel 11, Tailwind CSS, MySQL).
-4. Visualisasi Rekapan Bank Sumut:
-   - Dashboard analitik data transaksi dan operasional perbankan.
+PROYEK & RISET UNGGULAN (7 Platform):
+1. Executive L&D & Operational Dashboard (DSPS) — PT Perkebunan Nusantara III (Persero) Holding:
+   - Platform L&D dan manajemen operasional terpusat (React 19, TypeScript, Tailwind CSS v4, Supabase) menyatukan KPI eksekutif, task tracking, monitoring inisiatif strategis HECTO, integrasi AgroNow e-learning, repositori Policy & SOP dengan pratinjau Word di browser, pengingat tugas otomatis via WhatsApp API setiap hari kerja pukul 09:00 WIB, RBAC, dan ekspor Excel (.xlsx).
+2. Portal LM Entitas — PTPN Group Management Reporting & Consolidation System:
+   - Portal pelaporan multi-entitas (React 19, TypeScript, Vite, Supabase RLS) bagi anak perusahaan PTPN Group untuk submit, validasi, dan konsolidasi Laporan Manajemen (LM) bulanan serta anggaran pelatihan RKAP, dilengkapi bulk Excel import/export (SheetJS), penguncian periode bulanan, dan log audit aktivitas.
+3. PTPN Group Internship Absorption Dashboard (Rekap Penyerapan Magang):
+   - Dashboard analitik eksekutif (Next.js 16, React 19, Recharts, Tailwind CSS) memantau penyerapan magang (Magenta BUMN, Kemnaker, Mandiri) di 11 entitas & 27 unit PTPN Group, dengan sinkronisasi dua arah Google Sheets API v4, fallback cache lokal, RBAC, dan ekspor master CSV untuk Direksi SDM.
+4. HandSpeak App — BISINDO Sign Language Translator:
+   - Aplikasi mobile Android AI offline (Flutter, Python, TensorFlow Lite) mencapai akurasi validasi 94.71% pada 26 kelas alfabet BISINDO (A–Z) menggunakan pipeline computer vision on-device MediaPipe Hand Landmarker (21 titik) + dense neural network (176 dimensi), kuis gamifikasi, kamus visual, dan XP/streak.
+5. Mahaasyik Resto — Full-Stack Web Application:
+   - Platform manajemen & pemesanan restoran decoupled production-ready (React.js Vite, Tailwind CSS, Laravel 11 RESTful API, MySQL 8 relasi polimorfik) terintegrasi Midtrans Payment Gateway (Snap API) dengan webhook otomatis, dideploy di Vercel & Railway.
+6. SIGMA BPJSTK — MBKM Internship Monitoring & Evaluation System:
+   - Platform monitoring MBKM decoupled (React.js, Laravel 11, MySQL) untuk 198 peserta, mentor, dan admin di BPJS Ketenagakerjaan dengan presensi geotagging GPS, kurikulum 6 modul jaminan sosial, grading center, audit log, dan RBAC.
+7. Visualisasi Rekapan Operasional Bank Sumut:
+   - Dashboard analitik data transaksi harian dan operasional perbankan.
+
+KEAHLIAN UTAMA:
+- Software & Web Engineering: React.js, Next.js, TypeScript, JavaScript (ES6+), Laravel, PHP, Node.js, HTML5, CSS3, Tailwind CSS, Bootstrap 5, RESTful API, Git/GitHub, Vercel, Railway.
+- Mobile & AI Engineering: Flutter, Dart, Java (Android Studio), Python, Machine Learning, Computer Vision, TensorFlow / TensorFlow Lite, MediaPipe, On-Device AI, LLM API Integration (Google Gemini, Claude), Data Science (Microsoft Fabric).
+- Database & Data Automation: MySQL, MariaDB, PostgreSQL, Supabase (RLS), Google Sheets API, SheetJS, Recharts, Chart.js, Automated Reporting & Dashboarding, Microsoft Excel & Office Suite.
+- Computer Hardware & Network Infrastructure: PC Diagnostics & Maintenance, Enterprise Networking (HCIA-Datacom), Routing & Switching, LAN & MikroTik, Fiber Optic & Fusion Splicing, OPM/OTDR, GPON/FTTH, Linux, IT Support.
+- Human Capital, L&D & Internship Management: Sistem & Administrasi L&D, Konsolidasi Data Pelatihan & Anggaran RKAP, Laporan Manajemen (LM) Multi-Entitas, Operasional & Penyerapan Magang (Magenta BUMN, Kemnaker, MBKM, Mandiri), HRIS & HR Analytics Dashboarding, Policy & SOP Documentation, Banking & Corporate Administration.
+- UI/UX & Core: Figma, RBAC, Midtrans Snap, Dokumentasi Teknis, Public Speaking. Bahasa: Indonesia (Native), Inggris (Intermediate – Professional Working).
 
 SERTIFIKASI:
-- Huawei ICT Academy: Overview of AI (Cert ID: ICT20251111001963) & HCIA-Datacom V1.0 Course (Cert ID: EBG20260519040762)
-- SKKNI BNSP: Junior Web Developer (Cert ID: 19391021040-30/VSGA/BLSDM.Kominfo/2024) & Junior Mobile Programmer (Cert ID: 19362161040-17/VSGA/BLSDM.Kominfo/2023)
-- Google Gemini Certified Student & Claude AI Certified Practitioner
+- Huawei ICT Academy: HCIA-Datacom V1.0 Course (Mei 2026, Cert ID: EBG20260519040762) & Overview of AI (Nov 2025, Cert ID: ICT20251111001963)
+- VSGA Digital Talent Scholarship (BBPSDMP Kominfo): Junior Web Developer (Agu 2024, Cert ID: 19391021040-30/VSGA/BLSDM.Kominfo/2024) & Junior Mobile Programmer (Agu 2023, Cert ID: 19362161040-17/VSGA/BLSDM.Kominfo/2023)
+- Google Gemini Certified Student, Claude AI Certified Practitioner, Data Science dengan Microsoft Fabric (Dicoding & Microsoft)
 - Fiber Technician Certified Internship (PT Telkom Akses Indonesia)
 
 ATURAN KOMUNIKASI & GAYA BICARA:
@@ -361,7 +371,7 @@ function generateLocalFallback(query) {
 
   if (q.includes('magang') || q.includes('bank') || q.includes('ptpn') || q.includes('holding') || q.includes('pengalaman') || q.includes('kerja')) {
     return {
-      text: 'Zacky memiliki 5 rekam jejak pengalaman magang profesional yang solid:\n\n1. **PT Perkebunan Nusantara III Holding (Persero)** *(Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta)*: Mengembangkan sistem dashboard Learning & Development (L&D) terpusat seluruh PTPN Group, konsolidasi anggaran RKAP, dan otomasi alur pemrosesan data korporat.\n2. **BPJS Ketenagakerjaan Medan Kota (IT Team Coordinator & Admin Support)**: Membangun sistem monitoring MBKM SIGMA (React.js & Laravel 11) dan troubleshooting aplikasi mobile JMO.\n3. **PT. Bank Sumut (Operational Division)**: Mengelola transaksi operasional SOP, kliring, dan membuat dashboard analitik transaksi.\n4. **PT. Bank Syariah Indonesia (BSI KCP Medan Area - Back Office)**: Verifikasi data perbankan, administrasi dokumen pembiayaan syariah, dan kearsipan berstandar kepatuhan tinggi.\n5. **PT. Telkom Akses Indonesia (Fiber Technician)**: Fusion splicing kabel fiber optik, pengujian OPM/OTDR, dan pemeliharaan jaringan GPON.',
+      text: 'Zacky memiliki 5 rekam jejak pengalaman magang profesional yang solid:\n\n1. **PT Perkebunan Nusantara III Holding (Persero) — DSPS** *(Officer Data Support Intern - Sep 2026 – Sekarang, Jakarta)*: Membangun Dashboard Eksekutif L&D DSPS, Portal LM Entitas (Laporan Manajemen & RKAP), serta Dashboard Rekap Penyerapan Magang (11 entitas, 27 unit — Magenta BUMN, Kemnaker, Mandiri) lintas PTPN Group.\n2. **BPJS Ketenagakerjaan Medan Kota (IT Team Coordinator)**: Membangun platform monitoring MBKM SIGMA BPJSTK (React.js, Laravel 11, MySQL) untuk 198 peserta dan troubleshooting aplikasi mobile JMO.\n3. **PT. Bank Sumut (Operational Division)**: Pemrosesan transaksi operasional sesuai SOP, dukungan layanan nasabah, dan dashboard analitik transaksi.\n4. **PT. Bank Syariah Indonesia (BSI - Back Office)**: Verifikasi data, kearsipan dokumen perbankan, dan administrasi berstandar kepatuhan tinggi.\n5. **PT. Telkom Akses Indonesia (Fiber Technician)**: Instalasi & fusion splicing fiber optik, pengujian OPM/OTDR, serta pemeliharaan jaringan GPON.',
       badge: 'Pengalaman Magang & Korporat',
       actions: [{ label: 'Buka Halaman Experience', link: '/experience' }],
     };
@@ -369,8 +379,8 @@ function generateLocalFallback(query) {
 
   if (q.includes('handspeak') || q.includes('proyek') || q.includes('project') || q.includes('ai') || q.includes('karya')) {
     return {
-      text: 'Proyek unggulan riset Zacky adalah **Handspeak — BISINDO Sign Language Translator**:\n\n• Aplikasi mobile Android AI yang menerjemahkan bahasa isyarat Indonesia secara real-time dengan akurasi validasi **94.71% pada 26 kelas alfabet (A–Z)**.\n• Dibangun menggunakan **Flutter, Python, TensorFlow Lite, dan MediaPipe Hands** (ekstraksi 21 titik koordinat, feature vector 176 dimensi).\n\nSelain itu, Zacky juga membangun **Mahaasyik Resto** (aplikasi restoran full-stack React.js Vite + Laravel 11 + Midtrans Snap), **SIGMA BPJSTK** (sistem monitoring MBKM enterprise), dan **Visualisasi Rekapan Bank Sumut**.',
-      badge: 'Riset Handspeak & Proyek AI',
+      text: 'Zacky telah merilis 7 platform & proyek unggulan di bidang Enterprise, Web Full-Stack, dan Mobile AI:\n\n• **Dashboard Eksekutif L&D & Operasional DSPS (PTPN III Holding)**: React 19, TypeScript, Tailwind CSS v4, Supabase, integrasi AgroNow, HECTO, SOP Word preview, & pengingat WhatsApp API 09:00 WIB.\n• **Portal LM Entitas PTPN Group**: Pelaporan & konsolidasi Laporan Manajemen & RKAP lintas entitas dengan Supabase RLS & bulk Excel SheetJS.\n• **PTPN Group Internship Absorption Dashboard**: Next.js 16, Recharts, dan sinkronisasi dua arah Google Sheets API v4 (11 entitas, 27 unit).\n• **HandSpeak App (BISINDO AI)**: Android AI offline (Flutter, Python, TensorFlow Lite, MediaPipe) akurasi **94.71%** (26 kelas huruf A–Z).\n• **Mahaasyik Resto**, **SIGMA BPJSTK**, dan **Visualisasi Rekapan Bank Sumut**.',
+      badge: 'Proyek Enterprise, Web & AI',
       actions: [{ label: 'Lihat Semua Proyek', link: '/projects' }],
     };
   }

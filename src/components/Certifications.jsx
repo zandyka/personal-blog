@@ -12,7 +12,7 @@ const CERTIFICATIONS = [
     id: 'vsga-jmp',
     title: 'Junior Mobile Programmer (JMP)',
     issuer: 'VSGA Kominfo — DTS',
-    period: 'April 2023 - Mei 2023',
+    period: 'Agustus 2023',
     credentialType: 'Standar SKKNI',
     image: '/certificates/serti vsga jmp-1.webp',
     ratio: 1600 / 1131,

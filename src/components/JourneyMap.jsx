@@ -26,9 +26,9 @@ const LOCATIONS = [
     accent: '#059669',
     address: 'Gedung Agro Plaza, Jl. H. R. Rasuna Said Kav. X-2 No. 1, Kuningan, Jakarta Selatan',
     highlights: [
-      'Dashboard L&D terpusat Holding & Subholding PTPN Group',
-      'Konsolidasi anggaran RKAP untuk pelaporan korporat',
-      'Automasi alur pemrosesan data pelaporan manual',
+      'Dashboard Eksekutif L&D & Operasional DSPS (React 19, TypeScript, Supabase)',
+      'Portal LM Entitas & konsolidasi anggaran RKAP PTPN Group',
+      'Dashboard Rekap Penyerapan Magang lintas 11 entitas & 27 unit',
     ],
   },
   {
@@ -73,7 +73,7 @@ const LOCATIONS = [
     name: 'PT. Bank Syariah Indonesia (BSI)',
     shortName: 'Bank BSI',
     role: 'Back Office Intern (MBKM)',
-    period: 'Maret 2025 - Mei 2025',
+    period: 'Maret 2025 - Juni 2025',
     logo: '/logos/logo bsi.png',
     photo: '/journey/aboutsbi.png',
     photoPosition: 'center center',

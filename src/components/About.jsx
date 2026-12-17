@@ -63,8 +63,8 @@ const STATS = [
   },
   {
     label: 'Proyek Selesai',
-    sub: 'AI, Web & Mobile',
-    value: '4',
+    sub: 'AI, Web & Enterprise',
+    value: '7',
     decimals: 0,
     suffix: '+',
     icon: FolderGit2,
@@ -227,7 +227,7 @@ const About = () => {
                   fontWeight: 400,
                 }}
               >
-                Lulusan <strong>Teknik Informatika USU</strong> (Cum Laude, IPK 3.84) dengan pengalaman kerja di BUMN, perbankan, dan IT support. Berfokus pada rekayasa web modern, kecerdasan buatan on-device, dan desain visual.
+                Lulusan <strong>Teknik Informatika USU</strong> (Cum Laude, IPK 3.84) yang menjembatani rekayasa web, AI on-device, infrastruktur IT, dan sistem Human Capital / L&amp;D di BUMN, perbankan, serta operasional korporat.
               </p>
             </motion.div>
 
